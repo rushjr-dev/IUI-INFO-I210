@@ -1,0 +1,97 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+body {
+    background-color: aliceblue;
+    color: deepskyblue;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+h2 {
+    margin-bottom: 20px;
+    color: rgb(0, 108, 232);
+    font-size: 2rem;
+    text-align: center;
+}
+
+#FilterInput {
+    padding: 10px 20px;
+    width: 250px;
+    border: 1px solid rgb(0, 108, 232);
+    border-radius: 6px;
+    margin-right: 10px;
+    outline: none;
+    transition: all 0.2s ease;
+}
+
+#FilterInput:focus {
+    border-color: navy;
+    box-shadow: 0 0 5px rgba(0, 127, 200, 0.602);
+}
+
+button {
+    padding: 10px 14px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    background-color: rgb(0, 108, 232);
+    color: white;
+    font-size: 0.0 rem;
+    margin: 5px 5px 15px 0;
+    transition: all 0.2s ease;
+}
+
+button:hover {
+    background-color: rgb(0, 59, 126);
+}
+
+#SortAsc, #SortDesc {
+    background-color: deepskyblue;
+}
+
+#userList {
+    list-style: none;
+    width: 100%;
+    max-width: 500px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgb(0, 0, 0, 0.5);
+    padding: 20px;
+}
+
+#userList li {
+    padding: 20px;
+    border-bottom: 1px solid rgb(0, 108, 232);
+    transition: background-color 0.2s ease;
+}
+
+#userList li:last-child {
+    border-bottom: none;
+}
+
+#userList li:hover {
+    background-color: azure;
+}
+
+#userList strong {
+    font-size: 1.1rem;
+    color: rgba(0, 127, 200, 0.602);
+}
+
+#userList small {
+    display: block;
+    color: dimgrey;
+    margin-top: 4px;
+}
+
+.controls input,
+.controls button {
+    flex: 0 0 auto;
+}
